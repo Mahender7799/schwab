@@ -1,1 +1,0 @@
-print("Hello, World!", "C:\schwab_one\schwap.py")
